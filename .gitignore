@@ -1,0 +1,13 @@
+# Artefacts de build — on garde les vraies sources (src/*.h, src/*.cpp, src/qmldir, *.pro, PKGBUILD).
+build/
+pkg/
+*.pkg.tar.zst
+.qmake.stash
+
+# makepkg compile DANS src/ → ignorer SES artefacts générés (sans masquer les sources) :
+src/*.o
+src/moc_*.cpp
+src/moc_predefs.h
+src/Makefile
+src/.qmake.stash
+src/NoctaliaScratchpad/
